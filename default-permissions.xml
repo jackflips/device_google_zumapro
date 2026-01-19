@@ -54,6 +54,8 @@
         package="com.google.android.euicc">
         <!-- Notifications -->
         <permission name="android.permission.POST_NOTIFICATIONS" fixed="false"/>
+        <!-- Camera for QR code scanning -->
+        <permission name="android.permission.CAMERA" fixed="false"/>
     </exception>
     <exception
         package="com.google.android.apps.privacy.wildlife">
